@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityPulse AI | Civic Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">CityPulse <span>AI</span></div>
+    <div class="nav-links">
+        <a href="/">Citizen Portal</a>
+        <a href="/admin">Admin Dashboard</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <span class="eyebrow">AI-POWERED CIVIC INTELLIGENCE</span>
+        <h1>Building Better Cities,<br><span>One Report at a Time.</span></h1>
+        <p>Report civic issues. Let AI help analyze them. Work towards a smarter, more responsive city.</p>
+        <a href="#report" class="hero-btn">Report an Issue ↓</a>
+    </div>
+    <div class="hero-visual">
+        <div class="visual-card">
+            <div class="visual-icon">🏙️</div>
+            <h3>Smarter Cities</h3>
+            <p>AI-assisted civic issue management</p>
+        </div>
+    </div>
+</header>
+
+<main class="container" id="report">
+
+    <section class="section-heading">
+        <span class="eyebrow">CITIZEN SERVICES</span>
+        <h2>Report a Civic Issue</h2>
+        <p>Provide accurate details so the concerned department can understand the issue.</p>
+    </section>
+
+    <section class="form-card">
+        <form id="complaintForm">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" placeholder="Enter your name" required minlength="2" maxlength="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" maxlength="150">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Issue Location *</label>
+                <input type="text" id="location" placeholder="Street, area or locality" required minlength="2" maxlength="200">
+            </div>
+
+            <div class="form-group">
+                <label for="title">Complaint Title *</label>
+                <input type="text" id="title" placeholder="Example: Damaged road near main market" required minlength="5" maxlength="200">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Describe the Issue *</label>
+                <textarea id="description" rows="5" placeholder="Explain the problem in detail..." required minlength="10" maxlength="3000"></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">
+                Submit Complaint →
+            </button>
+
+            <p class="form-note">* Required fields. AI assessments are suggestions and require human verification.</p>
+        </form>
+    </section>
+
+    <section id="resultSection" class="result-section hidden">
+        <div class="result-card">
+            <h2>Complaint Submitted</h2>
+            <p id="resultMessage"></p>
+            <h3 id="complaintId"></h3>
+
+            <div id="aiResults"></div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>CityPulse AI</h3>
+    <p>Technology for smarter and more responsive cities.</p>
+    <p class="copyright">PRAYOG 2026 | AI-Powered Civic Intelligence Platform</p>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

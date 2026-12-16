@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityPulse AI | Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">CityPulse <span>AI</span></div>
+    <div class="nav-links">
+        <a href="/">Citizen Portal</a>
+        <a href="/admin">Admin Dashboard</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section class="section-heading">
+        <span class="eyebrow">ADMINISTRATION</span>
+        <h2>Civic Intelligence Dashboard</h2>
+        <p>Monitor citizen complaints and track civic issue resolution.</p>
+    </section>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <p>Total Complaints</p>
+            <h2 id="totalCount">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Pending</p>
+            <h2 id="pendingCount">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>In Progress</p>
+            <h2 id="progressCount">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Resolved</p>
+            <h2 id="resolvedCount">0</h2>
+        </div>
+
+    </section>
+
+    <section class="admin-section">
+        <div class="admin-heading">
+            <div>
+                <h2>Complaint Management</h2>
+                <p>Review and update citizen complaints.</p>
+            </div>
+
+            <button class="refresh-btn" onclick="loadDashboard()">
+                Refresh Data
+            </button>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Complaint</th>
+                        <th>Location</th>
+                        <th>Category</th>
+                        <th>Severity</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="complaintTable">
+                    <tr>
+                        <td colspan="8">Loading complaints...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="admin-section report-section">
+        <div class="admin-heading">
+            <div>
+                <h2>AI City Intelligence Report</h2>
+                <p>Generate insights from recorded civic complaints.</p>
+            </div>
+
+            <button class="report-btn" id="reportBtn" onclick="generateReport()">
+                Generate AI Report
+            </button>
+        </div>
+
+        <div id="reportResult" class="report-result">
+            <p>Click the button to generate your city report.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>CityPulse AI</h3>
+    <p>AI-Powered Civic Intelligence Platform</p>
+    <p class="copyright">PRAYOG 2026</p>
+</footer>
+
+<script src="/static/script.js"></script>
+<script src="/static/admin.js"></script>
+
+</body>
+</html>
